@@ -4922,7 +4922,7 @@ font-style: inherit;">{f(x)} &amp; </span><span class="sc" style="color: #5E5E5E
 background-color: null;
 font-style: inherit;">\haut</span><span class="ss" style="color: #20794D;
 background-color: null;
-font-style: inherit;">{-</span><span class="sc" style="color: #5E5E5E;
+font-style: inherit;">{+</span><span class="sc" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">\infty</span><span class="ss" style="color: #20794D;
 background-color: null;
@@ -4930,15 +4930,15 @@ font-style: inherit;">} &amp;&amp; </span><span class="sc" style="color: #5E5E5E
 background-color: null;
 font-style: inherit;">\bas</span><span class="ss" style="color: #20794D;
 background-color: null;
-font-style: inherit;">{5} &amp;&amp; </span><span class="sc" style="color: #5E5E5E;
+font-style: inherit;">{1} &amp;&amp; </span><span class="sc" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">\haut</span><span class="ss" style="color: #20794D;
 background-color: null;
-font-style: inherit;">{1} &amp;&amp; </span><span class="sc" style="color: #5E5E5E;
+font-style: inherit;">{5} &amp;&amp; </span><span class="sc" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">\bas</span><span class="ss" style="color: #20794D;
 background-color: null;
-font-style: inherit;">{+</span><span class="sc" style="color: #5E5E5E;
+font-style: inherit;">{-</span><span class="sc" style="color: #5E5E5E;
 background-color: null;
 font-style: inherit;">\infty</span><span class="ss" style="color: #20794D;
 background-color: null;
@@ -5621,7 +5621,7 @@ font-style: inherit;">$$</span></span></code></pre></div></div>
   <category>LaTeX</category>
   <guid>https://mathsinfolycee.fr/posts/2025_06_16_tablvar_latex/</guid>
   <pubDate>Sun, 15 Jun 2025 22:00:00 GMT</pubDate>
-  <media:content url="https://mathsinfolycee.fr/posts/2025_06_16_tablvar_latex/fig1.png" medium="image" type="image/png" height="69" width="144"/>
+  <media:content url="https://mathsinfolycee.fr/posts/2025_06_16_tablvar_latex/fig1.png" medium="image" type="image/png" height="71" width="144"/>
 </item>
 <item>
   <title>Le “Nobel des maths” décerné au Japonais Masaki Kashiwara</title>

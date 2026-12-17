@@ -41,20 +41,18 @@ $$
 Le code LaTeX :
       
 ```latex
-$$
-\begin{tablvar}{3} % Trois intervalles de variation, donc 3 colonnes
+$$\begin{tablvar}{3} % Trois intervalles de variation, donc 3 colonnes
 \hline
 x      & -\infty && -1 && 2 && +\infty \\
 \hline
-f'(x)  & & + & 0 & - & 0 & + & \\
+f'(x)  & & - & 0 & + & 0 & - & \\
 \hline
 % La partie la plus importante : les variations
 \variations{ 
-  \mil{f(x)} & \haut{-\infty} && \bas{5} && \haut{1} && \bas{+\infty} 
+  \mil{f(x)} & \haut{+\infty} && \bas{1} && \haut{5} && \bas{-\infty} 
 }
 \hline
-\end{tablvar}
-$$
+\end{tablvar}$$
 ```
 
 Le résultat :
